@@ -11,7 +11,9 @@ const Footer = () => {
         <a href="">Privacy Policy</a>
         <a href="">Press Room</a>
       </div>
-      <p className="footer__copyright">© 2023 MovieBox by Icha Victory</p>
+      <p className="footer__copyright">
+        © {new Date().getFullYear()} MovieBox by Samuel Aluko
+      </p>
     </div>
   );
 };
